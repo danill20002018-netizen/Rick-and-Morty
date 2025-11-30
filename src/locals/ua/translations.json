@@ -1,0 +1,63 @@
+{
+  "header": {
+    "name": "Рік та Морті",
+    "reference1": "персонажі",
+    "reference2": "про сайт"
+  },
+  "character": {
+    "status": {
+      "Alive":
+      {
+        "Male": "Живий",
+        "Female": "Жива",
+        "unknown": "Живе",
+        "Genderless": "Живе"
+      },
+      "Dead":  {
+        "Male": "Мертвий",
+        "Female": "Мертва",
+        "unknown": "Мертве",
+        "Genderless": "Мертве"
+      },
+      "unknown":
+      {
+        "Male": "невідомо",
+        "Female": "невідомо",
+        "unknown": "невідомо",
+        "Genderless": "невідомо"
+      }
+    },
+    "gender": {
+      "Female": "Жінка",
+      "Male": "Чоловік",
+      "Genderless": "Безгендерний",
+
+      "unknown": "невідомо"
+    },
+    "species":
+    {
+      "Human": "Людина",
+      "Mythological Creature": "Міфологічне створіння",
+      "Robot": "Робот",
+      "Alien": "Прибулець",
+      "Animal": "Тварина",
+      "Humanoid": "Гуманоїд",
+      "unknown": "невідомо"
+    },
+    "details": "деталі"
+  },
+  "character-page":
+  {
+    "list-of-location": "список локацій",
+    "details": "більше"
+  },
+  "footer":
+  {
+    "name": "Рік та Морті"
+  },
+  "filter":
+  {
+    "default":  "за замовчуванням",
+    "name": "ім'я"
+  }
+}

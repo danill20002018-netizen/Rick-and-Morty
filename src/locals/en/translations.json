@@ -1,0 +1,58 @@
+{
+  "header": {
+    "name": "Rick and Morty",
+    "reference1": "characters",
+    "reference2": "about"
+  },
+  "character": {
+    "status": {
+      "Alive": {
+        "Male": "Alive",
+        "Female": "Alive",
+        "unknown": "Alive",
+        "Genderless": "Alive"
+      },
+      "Dead": {
+        "Male": "Dead",
+        "Female": "Dead",
+        "unknown": "Dead",
+        "Genderless": "Dead"
+      },
+      "unknown":
+      {
+        "Male": "unknown",
+        "Female": "unknown",
+        "unknown": "unknown",
+        "Genderless": "unknown"
+      }
+    },
+    "gender": {
+      "Female": "Female",
+      "Male": "Male",
+      "Genderless": "Genderless",
+      "unknown": "unknown"
+    },
+    "species": {
+      "Human": "Human",
+      "Mythological Creature": "Mythological creature",
+      "Robot": "Robot",
+      "Alien": "Alien",
+      "Animal": "Animal",
+      "Humanoid": "Humanoid",
+      "unknown": "unknown"
+    }
+  },
+  "character-page":
+  {
+    "list-of-location": "list-of-location",
+    "details": "details"
+  },
+  "footer": {
+    "name": "Rick and Morty"
+  },
+  "filter":
+  {
+    "default":  "default",
+    "name": "name"
+  }
+}
